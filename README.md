@@ -32,7 +32,7 @@ No dialogue trees. No scripted answers. Every interrogation is different, and ev
 | **Evidence that changes the conversation** | Four clues are hidden in the garden. Hold one up and the suspects react, remember, or crack. The final six-step accusation needs both the culprit and the proof. |
 | **Characters with tells** | Wukong's tail shoots up when he lies, Bajie's ears flap, Sha freezes on his staff. Lip-synced voices inspired by classic Chinese TV adaptations. |
 | **Bilingual from the ground up** | Switch English ↔ 中文 mid-scene: prompts, voices, subtitles and narration all follow. |
-| **A world painted by hand (and AI)** | A Jiangnan garden in a painterly style, plus a 116-second shadow-puppet (*piying*) intro film. |
+| **A world painted by hand (and AI)** | A Jiangnan garden in a painterly style, plus a 112-second shadow-puppet (*piying*) intro film. |
 
 ## Watch
 
