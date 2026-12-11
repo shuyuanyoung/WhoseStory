@@ -41,6 +41,16 @@ No dialogue trees. No scripted answers. Every interrogation is different, and ev
   <i>45-second teaser on the website · full 5-minute video in <a href="../../releases/latest">Releases</a></i>
 </p>
 
+## The story begins in shadow
+
+A 112-second **shadow-puppet (*piying*) film** opens the game: paper-cut figures on a lamp-lit screen, a *guqin* and *xiao* score, English and Chinese subtitles.
+
+<p align="center">
+  <a href="https://shuyuanyoung.github.io/WhoseStory/#piying"><img src="docs/img/piying_poster.jpg" alt="Watch the shadow-puppet intro" width="80%"></a><br>
+  <i>Watch it on the website · 1080p file in <a href="../../releases/latest">Releases</a></i>
+</p>
+<p><img src="docs/img/f33_piying_characters.jpg" width="49%"> <img src="docs/img/f36_intro_sub.jpg" width="49%"></p>
+
 ## Screenshots
 
 <p>
@@ -89,7 +99,8 @@ Interested in the project, a collaboration or a licence? Open an issue or contac
 - **谎言可以推理**：每句回答在说出口之前，都会先用代码按角色规则检查一遍，保证案子公平可解。
 - **物证改变对话**：四件物证藏在园中，举起物证，嫌疑人会有反应、想起细节或露馅。
 - **中英双语**：游戏中随时切换，语音、字幕、旁白一起切换。
-- **皮影开场**：116 秒皮影戏动画交代前情，江南园林手绘风格场景。
+- **皮影开场**：112 秒皮影戏动画交代前情，配古琴和箫，中英双语字幕，可以在网站上直接观看。
+- **江南园林**：手绘风格的场景。
 
 这是明尼苏达大学 CSCI 5619 的课程项目，目前是可以玩的原型。欢迎合作和授权洽谈。
 
